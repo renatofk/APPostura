@@ -26,8 +26,8 @@ Este projeto é um **web app leve** que utiliza a webcam do computador para moni
 1. Clone este repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/monitor-postura.git
-cd monitor-postura
+git clone https://github.com/renatofk/APPostura.git
+cd APPostura
 ```
 
 2. Abra o arquivo index.html no navegador (Chrome ou Edge recomendado)
