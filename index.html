@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detector de Postura</title>
+  <style>
+    body { text-align: center; font-family: Arial; background: #f0f0f0; }
+    video { border: 2px solid #333; margin-top: 20px; }
+    #alerta { font-size: 20px; margin-top: 20px; font-weight: bold; }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h1>Monitor de Postura</h1>
+  <video id="webcam" autoplay playsinline width="640" height="480"></video>
+  
+  <div id="alerta">Analisando postura...</div>
+  
+  <button id="btnVerificar">Verificar agora</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose"></script>
+  <script src="script.js"></script>
+</body>
+</html>
